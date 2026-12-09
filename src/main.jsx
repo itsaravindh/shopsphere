@@ -10,7 +10,7 @@ import './index.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-   <BrowserRouter basename="/shopsphere">
+   <BrowserRouter basename="/">
       <ToastProvider>
         <AuthProvider>
           <CartProvider>
